@@ -1,0 +1,5 @@
+.venv/
+data/
+__pycache__/
+.DS_Store
+results_train_output.txt
