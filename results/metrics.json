@@ -1,0 +1,14 @@
+{
+ "test_images": 624,
+ "accuracy": 0.9631,
+ "roc_auc": 0.9948,
+ "sensitivity_recall": 0.9872,
+ "specificity": 0.9231,
+ "precision": 0.9553,
+ "confusion": {
+  "tn": 216,
+  "fp": 18,
+  "fn": 5,
+  "tp": 385
+ }
+}
